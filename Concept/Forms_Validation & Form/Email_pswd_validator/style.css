@@ -1,0 +1,182 @@
+:root {
+  --bg: #eef2f6;
+  --surface: #ffffff;
+  --text: #1c2733;
+  --muted: #5d6b7a;
+  --border: #c9d3de;
+  --accent: #2563eb;
+  --valid: #15803d;
+  --invalid: #c62828;
+  --weak: #c62828;
+  --medium: #d98a00;
+  --strong: #15803d;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  background: var(--surface);
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(20, 40, 70, 0.1);
+}
+
+h1 { margin: 0 0 6px; font-size: 1.5rem; }
+.intro { margin: 0 0 24px; color: var(--muted); }
+
+.field { margin-bottom: 20px; }
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+input {
+  width: 100%;
+  padding: 11px 12px;
+  font-size: 1rem;
+  color: var(--text);
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+/* Validation states: add .valid / .invalid to the .field div from JS */
+.field.valid input { border-color: var(--valid); }
+.field.invalid input { border-color: var(--invalid); }
+
+.message {
+  display: block;
+  min-height: 1.1em;
+  margin-top: 6px;
+  font-size: 0.85rem;
+}
+.field.valid .message { color: var(--valid); }
+.field.invalid .message { color: var(--invalid); }
+
+/* Password input + show/hide button */
+.input-wrap { position: relative; }
+.input-wrap input { padding-right: 64px; }
+
+.toggle {
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  transform: translateY(-50%);
+  padding: 4px 8px;
+  border: none;
+  background: none;
+  color: var(--accent);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Strength meter: set width and add .weak / .medium / .strong from JS */
+.strength {
+  height: 6px;
+  margin-top: 10px;
+  background: #e3e9ef;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.strength-bar {
+  height: 100%;
+  width: 0;
+  background: var(--weak);
+  transition: width 0.25s, background-color 0.25s;
+}
+.strength-bar.weak   { width: 33%;  background: var(--weak); }
+.strength-bar.medium { width: 66%;  background: var(--medium); }
+.strength-bar.strong { width: 100%; background: var(--strong); }
+
+.strength-text {
+  display: block;
+  min-height: 1.1em;
+  margin-top: 6px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+/* Rules checklist: add .met to an <li> from JS */
+.rules {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.rules li {
+  position: relative;
+  padding-left: 22px;
+  margin-bottom: 4px;
+}
+
+.rules li::before {
+  content: "✕";
+  position: absolute;
+  left: 0;
+  color: var(--invalid);
+  font-weight: 700;
+}
+
+.rules li.met { color: var(--valid); }
+.rules li.met::before { content: "✓"; color: var(--valid); }
+
+/* Submit */
+.submit {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s, opacity 0.15s;
+}
+.submit:hover { background: #1d4fd0; }
+.submit:disabled { opacity: 0.5; cursor: not-allowed; }
+.submit:focus-visible,
+.toggle:focus-visible {
+  outline: 3px solid rgba(37, 99, 235, 0.4);
+  outline-offset: 2px;
+}
+
+.form-status {
+  min-height: 1.2em;
+  margin: 14px 0 0;
+  text-align: center;
+  font-size: 0.9rem;
+}
+.form-status.success { color: var(--valid); }
+.form-status.error { color: var(--invalid); }
+
+@media (max-width: 480px) {
+  .card { padding: 24px 20px; }
+}
