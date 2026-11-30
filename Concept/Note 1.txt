@@ -1,1 +1,5 @@
 1.Reading values from input, textarea, select
+2.Prevent default submission
+3.Inline and JS=based validation
+4.Showing error messages conditionally 
+5.Pattern attribute vs custom regex

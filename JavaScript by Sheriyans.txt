@@ -12,4 +12,5 @@ Part-1
 8.Object 10-30-26(Done)
 
 Part-2
-1.
+1.The Dom 11-02-2026 ()
+2.Events Handling & Events
