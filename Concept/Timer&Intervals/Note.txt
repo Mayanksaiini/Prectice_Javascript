@@ -1,0 +1,4 @@
+Timers & Interval
+
+> setTimers&intervals
+> ClearTimeout&intervals

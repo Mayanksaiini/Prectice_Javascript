@@ -1,0 +1,7 @@
+Local storage, SessionStorage, and Cookies
+
+1.localStorage API: setItem,getItem,removeitem,clear
+2.SessionStorage API
+3.Storing/retrieving strings vs JSON
+4.Basic cookie structure (manualkey=value; path=/format)
+ 
