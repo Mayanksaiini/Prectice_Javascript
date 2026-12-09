@@ -40,13 +40,13 @@ function showUsers(arr) {
   let cards = document.querySelector(".cards");
 
   // Clear previous cards
-  cards.innerHTML = "";
+  cards.innerHTML = ""; // initially search karne se pehle container empty ho jayega
 
   // Check if no users found
   if (arr.length === 0) {
-    let message = document.createElement("h3");
-    message.classList.add("no-user");
-    message.textContent = "No User Found 😕";
+    let message = document.createElement("h3");  // this part isn't available in  html
+    message.classList.add("no-user"); // 
+    message.textContent = "No User Found 😕"; // screen per kya show 
 
     cards.appendChild(message);
     return;
@@ -55,11 +55,11 @@ function showUsers(arr) {
   arr.forEach(function (user) {
 
     // Create card
-    let card = document.createElement("div");
+    let card = document.createElement("div"); // this part isn't available in  html
     card.classList.add("card");
 
     // Create image
-    let img = document.createElement("img");
+    let img = document.createElement("img"); // this part isn't available in  html
     img.src = user.pic;
     img.classList.add("bg-img");
     img.alt = user.name;
