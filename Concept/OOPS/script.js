@@ -128,4 +128,4 @@ Object.setPrototypeOf(user1, userMethods);
 Object.setPrototypeOf(user2, userMethods);
 
 user1.sayHello();
-user2.sayHello();
+user2.sayHello(); 
