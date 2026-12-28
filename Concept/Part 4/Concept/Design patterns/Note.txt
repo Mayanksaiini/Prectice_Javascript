@@ -1,0 +1,17 @@
+📚 **1. Design Patterns in JavaScript**
+
+- ✅ **Teach:**
+  - Module Pattern (IIFE)
+  - Revealing Module Pattern
+  - Factory Function Pattern
+  - Observer Pattern (basic pub-sub)
+
+- ⚠️ **Confusion:**
+  - Module vs Factory
+  - IIFE vs Arrow Function
+
+- 🧠 **Mindset:**
+  - Patterns are reusable ways to solve frequent design problems.
+
+- 🧪 **Practice:**
+  - Build Notification Service using Observer Pattern.
