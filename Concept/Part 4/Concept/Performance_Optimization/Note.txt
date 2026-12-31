@@ -1,0 +1,18 @@
+## 🚀 2. Performance Optimization
+
+- ✅ **Teach:**
+  - Debouncing and Throttling
+  - Lazy Loading Images (with `IntersectionObserver`)
+  - Code Splitting (intro level)
+  - Avoiding unnecessary reflows and repaints
+  - Memory leaks: timers, event listeners
+
+- ⚠️ **Confusion:**
+  - Debounce vs Throttle timing behavior
+
+- 🧠 **Mindset:**
+  - UX is speed + responsiveness
+
+- 🧪 **Practice:**
+  - Live search with debounce
+  - Scroll-based lazy loading list
